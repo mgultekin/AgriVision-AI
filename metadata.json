@@ -1,0 +1,7 @@
+{
+  "name": "AgriVision AI",
+  "description": "Smart farming assistant providing satellite-based analysis, weather forecasts, and AI-driven agricultural advice for your fields.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
